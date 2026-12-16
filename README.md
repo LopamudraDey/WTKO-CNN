@@ -1,7 +1,7 @@
 # WTKO-CNN Model Architecture
 
 
-<img width="1771" height="581" alt="workflow3" src="https://github.com/user-attachments/assets/8076b561-d5d5-425e-98c6-c64738fe5ef2" />
+<img width="1480" height="541" alt="saliancy" src="https://github.com/user-attachments/assets/a8a601d4-01bf-4da8-a362-f5b8e0db2ae1" />
 
 
 
