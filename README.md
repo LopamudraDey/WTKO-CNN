@@ -18,7 +18,7 @@ The pipeline accepts WT and KO BED files as input, allowing
 researchers to apply the analytical workflow without implementing the individual computational steps from scratch. Here WT.bed and KO.bed are the input WT and KO ATAC-seq BED files. All the results (600bp sequence of Peaks, training-validation accuracy for each epoch, confusion matrix, saliency peaks) will be stored inside the Results Folder.
  Command to Execute the Pipeline: 
 
-python WTKO_CNN.py --wt.bed WT.bed --ko.bed KO.bed --genome mm10.fa --outdir Results
+python WTKO_CNN.py --wt_bed WT.bed --ko.bed KO_bed --genome mm10.fa --outdir Results
 
 Internally, the pipeline will do the following operations:
 
